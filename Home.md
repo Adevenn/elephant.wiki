@@ -2,6 +2,7 @@ Welcome to the my_netia_client wiki!
 
 
 TODO :
+- Add Singleton pattern on each class that need it (Client, Server, Database, ...)
 - Manage the client app when server is disconnected
 - Assur that only 1 network request is running at a time
 - Upgrade the network by reducing the number of request (by using json for exemple)
