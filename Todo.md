@@ -1,6 +1,3 @@
-Welcome to the my_netia_client wiki!
-
-
 TODO :
 - Manage error when public key become wrong (e.g. server restarted since the last resquest) => store the query ->  init() (ask for server public key) -> make the query
 - Add Singleton pattern on each class that need it (Client, Server, ...)
