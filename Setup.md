@@ -11,7 +11,7 @@ Install PostgreSQL on your device. https://www.postgresql.org/download/
 \
 (Don't forget to setup users, port, security, etc...)
 
-Once your server is ready, import config from https://github.com/Adevenn/my_netia_server
+Once your server is ready, import config file from https://github.com/Adevenn/my_netia_server
 \
 https://www.postgresql.org/docs/9.1/backup-dump.html
 
