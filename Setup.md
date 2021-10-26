@@ -1,0 +1,26 @@
+In this page, i will explain how to set up _my_netia_.
+
+The whole app is divided in 3 parts. _Database_, _Server App_ and _Client app_.
+
+I personnaly use a raspberry to host my server and database. I don't recommand this.
+The best way is to seperate database and server and secure your network as much as possible (look at network segmentation e.g.).
+
+## Database:
+
+Install PostgreSQL on your device. https://www.postgresql.org/download/
+\
+(Don't forget to setup users, port, security, etc...)
+
+Once your server is ready, import config from https://github.com/Adevenn/my_netia_server
+\
+https://www.postgresql.org/docs/9.1/backup-dump.html
+
+Once done, your database is ready to store your datas !
+
+
+## Server:
+
+
+
+## Client:
+
