@@ -14,6 +14,9 @@ Install PostgreSQL on your database server. https://www.postgresql.org/download/
 Once your server is ready, import config file from https://github.com/Adevenn/my_netia_server
 \
 https://www.postgresql.org/docs/9.1/backup-dump.html
+\
+(Modify the config file if necessary)
+
 
 Once done, your database is ready to store your datas !
 
