@@ -5,6 +5,8 @@ The whole app is divided in 3 parts. _Database_, _Server App_ and _Client app_.
 I personnaly use a raspberry to host my server and database. I don't recommand this.
 The best way is to seperate database and server and secure your network as much as possible (look at network segmentation e.g.).
 
+I suggest to add a CRON task on each server to start the app when the server boot.
+
 ## Database:
 
 Install PostgreSQL on your database server. https://www.postgresql.org/download/
