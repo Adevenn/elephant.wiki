@@ -20,7 +20,9 @@ Once done, your database is ready to store your datas !
 
 ## Server:
 
-
+Copy paste the my_netia_server_OS.exe file from https://github.com/Adevenn/my_netia_server to your server
+\
+Start the server and add args needed [ipSever, portServer, ipDatabase, portDatabase]
 
 ## Client:
 
