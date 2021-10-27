@@ -7,7 +7,7 @@ The best way is to seperate database and server and secure your network as much 
 
 ## Database:
 
-Install PostgreSQL on your device. https://www.postgresql.org/download/
+Install PostgreSQL on your database server. https://www.postgresql.org/download/
 \
 (Don't forget to setup users, port, security, etc...)
 
