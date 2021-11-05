@@ -1,6 +1,6 @@
 ## Assure you have server and database before launching the app
 If not, look at the setup page
-> https://github.com/Adevenn/my_netia_client/wiki/Setup
+> https://github.com/Adevenn/my_netia_server/wiki/Setup
 ### Connect to the server and enter you ids
 
 > ip -> your server ip\
