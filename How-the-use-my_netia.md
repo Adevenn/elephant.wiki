@@ -1,4 +1,5 @@
-## Assure you have a server and a database before launching the app. If not, look at the setup page
+## Assure you have a server and a database before launching the app.
+If not, look at the setup page
 > https://github.com/Adevenn/my_netia_client/wiki/Setup
 ### Connect to the server and enter you ids
 
