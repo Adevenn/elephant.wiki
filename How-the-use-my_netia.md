@@ -3,20 +3,16 @@ If not, look at the setup page
 > https://github.com/Adevenn/my_netia_server/wiki/Setup
 ### Connect to the server and enter you ids
 
-> ip -> your server ip\
-> port -> your server port\
-> name -> database name\
 > login -> database login\
 > password -> database password
 
 ### Add your first cell
 
-> click on the top right button to open the cell screen\
 > click on the bottom button 'Add cell' and follow instructions
 
 ### Add your first sheet
 
-> if you've created a Book, then you will see the sheet button the main screen\
+> if you've created a Book, then you will see the sheet button (bottom left) on the element screen\
 > click it to open the sheet screen\
 > click on the bottom button and follow instructions
 
